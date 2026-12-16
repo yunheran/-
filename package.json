@@ -1,0 +1,13 @@
+{
+  "name": "sampling-reminder-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "取样管家：面向多批次、多种类实验件的取样排期与提醒 PWA",
+  "scripts": {
+    "start": "node server.mjs",
+    "start:lan": "node server.mjs --host 0.0.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
