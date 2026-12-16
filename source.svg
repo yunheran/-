@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="20" x2="960" y2="1020" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A4439"/>
+      <stop offset="0.55" stop-color="#0E5B4B"/>
+      <stop offset="1" stop-color="#177E69"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.1" r="0.85">
+      <stop offset="0" stop-color="#F4B15C" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#F4B15C" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="32" stdDeviation="34" flood-color="#03231C" flood-opacity="0.32"/>
+    </filter>
+    <clipPath id="calClip">
+      <rect x="196" y="260" width="552" height="520" rx="104"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <circle cx="108" cy="884" r="320" fill="#2CA58C" opacity="0.16"/>
+  <circle cx="900" cy="240" r="190" fill="#F4B15C" opacity="0.06"/>
+
+  <!-- Calendar page -->
+  <g filter="url(#shadow)">
+    <rect x="196" y="260" width="552" height="520" rx="104" fill="#FBFCF7"/>
+    <g clip-path="url(#calClip)">
+      <rect x="196" y="260" width="552" height="148" fill="#EDF4EC"/>
+      <rect x="196" y="406" width="552" height="5" fill="#D9E7DC"/>
+      <rect x="260" y="318" width="176" height="30" rx="15" fill="#0F5E4E" opacity="0.9"/>
+      <circle cx="492" cy="333" r="15" fill="#F3AD4E"/>
+    </g>
+    <path d="M328 610l74 68 142-162" fill="none" stroke="#0F5E4E" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Binding rings sit above the page -->
+  <g>
+    <rect x="338" y="178" width="64" height="172" rx="32" fill="#FBFCF7"/>
+    <rect x="542" y="178" width="64" height="172" rx="32" fill="#FBFCF7"/>
+    <rect x="338" y="178" width="64" height="56" rx="28" fill="#D9E7DC"/>
+    <rect x="542" y="178" width="64" height="56" rx="28" fill="#D9E7DC"/>
+  </g>
+
+  <!-- Reminder clock -->
+  <g filter="url(#shadow)">
+    <circle cx="752" cy="756" r="182" fill="#FBFCF7"/>
+    <circle cx="752" cy="756" r="158" fill="#F3AD4E"/>
+    <path d="M752 670v92l62 38" fill="none" stroke="#FBFCF7" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="752" cy="756" r="12" fill="#FBFCF7"/>
+  </g>
+</svg>
